@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Benedict Mpoy 👋
 
-<!--
-**letonnantben-commits/letonnantben-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Brand & growth designer with a dev background.**
+I combine strategy, design and code to help brands look sharp, communicate clearly and grow online.
 
-Here are some ideas to get you started:
+## 🎯 What I do
+- **Brand strategy & identity**: positioning, logos, visual identity, messaging
+- **Web design & development**: websites and landing pages built to convert
+- **Growth & SEO**: getting brands found on search engines and AI answers
+- **Web tools**: tools that solve everyday problems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Projects
+
+| Project | What it is |
+|---|---|
+| [The Sixty 2](https://thesixty2.com) | Creative collective: strategy and design for brands and digital products |
+| [Design Like A Pro](https://designlikea.pro) | Free design tools: image converter, QR code generator, free fonts,.. |
+| [CaseConverta](https://caseconverta.com) | Free online text case converter |
+
+## 🧰 Skills
+Brand strategy · Visual identity · UI/UX & web design · SEO/GEO · Landing pages · HTML/CSS/JavaScript · Vibe coding
+
+## 🎓 Background
+Bachelor's degree in software development.
+
+## 📫 Find me
+- 🌐 [thesixty2.com](https://thesixty2.com)
+- 🎨 [designlikea.pro](https://designlikea.pro)
+- 🔤 [caseconverta.com](https://caseconverta.com)
