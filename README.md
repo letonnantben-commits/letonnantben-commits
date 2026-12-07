@@ -14,7 +14,7 @@ I combine strategy, design and code to help brands look sharp, communicate clear
 | Project | What it is |
 |---|---|
 | [The Sixty 2](https://thesixty2.com) | Creative collective: strategy and design for brands and digital products |
-| [Design Like A Pro](https://designlikea.pro) | Free design tools: image converter, QR code generator, free fonts,.. |
+| [Design Like A Pro](https://designlikea.pro) | Free design tools: image converter, QR code generator, free fonts and more |
 | [CaseConverta](https://caseconverta.com) | Free online text case converter |
 
 ## 🧰 Skills
